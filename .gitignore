@@ -1,0 +1,5 @@
+# The generated per-machine API key — never commit this
+api-key.txt
+
+# Runtime / logs
+*.log
